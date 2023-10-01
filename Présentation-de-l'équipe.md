@@ -1,1 +1,1 @@
-Meh
+Notre équipe se compose de 2 personnes, Léo Mougin et Thibault Boisseau. Nous habitons tous les deux dans la même coloc et avons décidé de travailler ensemble pour ce projet, tant sur le plan pratique que personnel.
