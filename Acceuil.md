@@ -1,1 +1,0 @@
-Bienvenue sur le projet d'application mobile pour le cours 8INF865 de l'UQAC !
