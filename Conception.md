@@ -1,4 +1,4 @@
-#Pseudo-personas
+# Pseudo-personas
 
 Nous détaillons ici les personas que nous considérerons pour la conception de notre application.
 
@@ -13,11 +13,11 @@ Localisation: Clermont Ferrand, Centre Ville.
 Situation familiale: Fils unique, habite chez ses parents.
 Intérêts: Judo, Langues étrangères
 Occupations: Rentre en seconde L au lycée.
-Personnalité: Plutôt timide, il n'est pas déranger par la solitude même s'il préfère passer du temps avec ces amis
+Personnalité: Plutôt timide, il n'est pas dérangé par la solitude même s'il préfère passer du temps avec ses amis
 
 ### Objectifs
 
-Jeremy a essayer beaucoup de jeux mobile. Quand il a du temps libre et qu'il s'est lassé des jeux actuels, il cherche de nouveaux jeux sur le play store.
+Jeremy a essayé beaucoup de jeux mobiles. Quand il a du temps libre et qu'il s'est lassé des jeux actuels, il cherche de nouveaux jeux sur le play store.
 
 ### Frustrations
 
@@ -26,7 +26,7 @@ Souvent à la recherche d'une activité dans le bus pour aller au lycée, ou pen
 ### Profil de jeu
 
 Ne possède pas de console ou d'ordinateur personnel.
-A découvert le jeux vidéo à travers les jeux mobiles et à joué à de nombreux jeux.
+A découvert le jeu vidéo à travers les jeux mobiles et à joué à de nombreux jeux.
 Est à l'aise pour installer et désinstaller des jeux pour changer.
 
 ## Cloé
@@ -36,12 +36,48 @@ Est à l'aise pour installer et désinstaller des jeux pour changer.
 Age: 22 ans
 Localisation: Banlieue de Cambridge
 Situation familiale: Vie seule
-Intérêts: 
-Occupations: 
-Personnalité: 
+Intérêts: Photographie, Jeux de sociétés, Natation
+Occupations: Finis des études d'anthropologie
+Personnalité: Aime découvrir de nouvelles choses, passe beaucoup de temps en extérieur.
 
 ### Objectifs
 
+Cloé aime découvrir de nouveaux jeux. Elle ne s'investit jamais totalement dans les jeux trop complexes par manque de temps.
+
 ### Frustrations
 
+Cloé n'a pas trouvé de jeu sur téléphone qui lui convienne.
+Une contrainte qui lui déplaît est les barrières qui sont misent en place pour limiter l'accès du joueur au contenu dans le but de lui faire payer.
+
 ### Profil de jeu
+
+Cloé n'a pas de jeux vidéo mais elle aime jouer chez des amis.
+Elle possède par contre de nombreux jeux de sociétés qu'elle apporte à des clubs de jeux pour faire découvrir ces jeux préférés.
+Il est à noter que Cloé ne parle pas d'autres langues que l'anglais. Elle ne joue donc qu'à des jeux dans cette langue.
+
+## Salomon
+
+### Informations démographiques
+
+Age: 34 ans
+Localisation: Paris Centre
+Situation familiale: Viens d'emménager avec son épouse.
+Intérêts: Voyages, Films, Documentaires historiques, Tennis.
+Occupations: Occupe le poste de DRH dans une petite boite dans Paris.
+Personnalité: Très organisé, aime parler de ces intérêts.
+
+### Objectifs
+
+Salomon cherche quelque chose qu'il peut faire durant les trajets. Il veut pouvoir en parler à ses collègues à la pause-café.
+
+### Frustrations
+
+Salomon n'aime pas les jeux trop enfantins, il aimerait bien jouer à des jeux sur son téléphone, mais il ne peut s’empêcher de penser que cela n'est pas fait pour lui quand il voit l'esthétique de la plupart des jeux mobile. 
+
+### Profil de jeu
+
+Salomon joue quelques fois sur la console de salon de son épouse.
+
+# Flux d'utilisation
+
+# Fil de fer
