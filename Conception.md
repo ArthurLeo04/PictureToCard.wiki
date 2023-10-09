@@ -80,4 +80,12 @@ Salomon joue quelques fois sur la console de salon de son épouse.
 
 # Flux d'utilisation
 
+## Modifier/Créer un deck
+
+![Flux d'utilisation Modifier ou Créer un deck](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Modifier_Cr%C3%A9er%20un%20deck.jpg)
+
+## Lancer une partie
+
+![Flux d'utilisation Lancer une partie](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Lancer%20une%20partie.jpg)
+
 # Fil de fer
