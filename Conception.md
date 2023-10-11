@@ -78,6 +78,30 @@ Salomon n'aime pas les jeux trop enfantins, il aimerait bien jouer à des jeux s
 
 Salomon joue quelques fois sur la console de salon de son épouse.
 
+## Anne
+
+### Informations démographiques
+
+Age: 69 ans
+Localisation: chicoutimi
+Situation familiale: Mère de 2 enfants, grand-mère de 3 petits enfants.
+Intérêts: Jardinage, jeux de réflexion et randonnée.
+Occupations: Retraité.
+Personnalité: Pleine de vie, souriante, adore ses petits enfants.
+
+### Objectifs
+
+Elle cherche une activité à faire avec ses petits enfants qui soit à la fois bon pour la santé et qui ne les désintéresse pas.
+
+### Frustrations
+
+Anne n'est pas très douée avec les nouvelles technologie mais fait des efforts. Elle aimerait également que ses petits enfants décollent de leur écran quand elle passe du temps avec eux.
+
+### Profil de jeu
+
+Anne s'entraine à utiliser de nouvelles technologie et s'y adapte progressivement.
+
+
 # Flux d'utilisation
 
 ## Modifier/Créer un deck
