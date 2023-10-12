@@ -112,4 +112,8 @@ Anne s'entraine à utiliser de nouvelles technologie et s'y adapte progressiveme
 
 ![Flux d'utilisation Lancer une partie](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Lancer%20une%20partie.jpg)
 
+## Prendre une photo
+
+## Tutoriel du jeu
+
 # Fil de fer
