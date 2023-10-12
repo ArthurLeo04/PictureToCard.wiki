@@ -114,12 +114,10 @@ Anne s'entraine à utiliser de nouvelles technologie et s'y adapte progressiveme
 
 ## Prendre une photo
 
-![Flux d'utilisation Prendre une photo]
-(https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utiisation%20Prendre%20une%20photo.png)
+![Flux d'utilisation Prendre une photo](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utiisation%20Prendre%20une%20photo.jpg)
 
 ## Tutoriel du jeu
 
-![Flux d'utilisation Tutoriel du jeu]
-(https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Tutoriel.png)
+![Flux d'utilisation Tutoriel du jeu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Tutoriel.jpg)
 
 # Fil de fer
