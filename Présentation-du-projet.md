@@ -46,23 +46,12 @@ Clash Royale est un jeu mobile de stratégie en temps réel développé par Supe
 - Équilibrage des cartes.
 - Dépendance au temps.
 
-## The cosmic Wheel Sisterhood
-
 ## Pierre Feuille Ciseaux Lézard Spock
 
 Le jeu "Pierre-Papier-Ciseaux-Lézard-Spock" est une variante étendue du jeu classique "Pierre-Papier-Ciseaux". Il a été popularisé par la série télévisée "The Big Bang Theory". 
-Les cinq éléments du jeu sont les suivants, et chaque élément peut être soit vainqueur, soit vaincu par un ou deux des autres éléments :
 
-- Pierre écrase Ciseaux (Pierre gagne contre Ciseaux).
-- Ciseaux coupent Papier (Ciseaux gagnent contre Papier).
-- Papier enveloppe Pierre (Papier gagne contre Pierre).
-- Pierre écrase Lézard (Pierre gagne contre Lézard).
-- Lézard empoisonne Spock (Lézard gagne contre Spock).
-- Spock casse Ciseaux (Spock gagne contre Ciseaux).
-- Ciseaux décapitent Lézard (Ciseaux gagnent contre Lézard).
-- Lézard mange Papier (Lézard gagne contre Papier).
-- Papier discrédite Spock (Papier gagne contre Spock).
-- Spock vaporise Pierre (Spock gagne contre Pierre).
+![PFCLS](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/pierre-logo_2-300x300.jpg)
+
 Les joueurs choisissent l'un des cinq éléments, et ensuite, la victoire ou la défaite est déterminée en fonction des interactions spécifiques entre les éléments. Le but du jeu est de deviner le choix de l'adversaire et de choisir l'élément qui le bat.
 
 Le jeu est principalement joué en mode duel, où deux joueurs se font face, mais il peut également être adapté pour des jeux de groupe. Il combine l'élément de chance avec une stratégie pour anticiper les choix de l'adversaire.
@@ -74,6 +63,33 @@ Le jeu est principalement joué en mode duel, où deux joueurs se font face, mai
 ### Points faibles
 - Limité en duel.
 - Possible seulement en présentiel.
+
+## Pierre Feuille Ciseaux en jeu de carte
+
+Il est à noter qu'il existe des versions de pierre-feuille-ciseau qui utilisent des cartes.
+
+C'est ce petit jeu qui sert d'inspiration pour notre jeu, malgré de notables différences.
+
+### Points forts
+
+- Le jeu passe d'un jeu de hasard à une jeu de stratégie et de gestion de ressources
+- Simplicité des règles malgré une bonne profondeur de jeu
+
+### Points faibles
+
+- Besoin d'avoir les cartes
+
+## The Cosmic Wheel Sisterhood
+
+The Cosmic Wheel Sisterhood est un jeu narratif où l'une des mécaniques principales et la création de cartes de tarot.
+
+### Points forts
+
+- Mêler narration avec la création de carte ainsi que l'utilisation de ces cartes dans l'histoire
+
+### Points faible
+
+- Jeu assez peu connu
 
 # Valeur ajoutée
 
