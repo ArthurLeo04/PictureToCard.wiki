@@ -99,7 +99,7 @@ The Cosmic Wheel Sisterhood est un jeu narratif où l'une des mécaniques princi
 
 [Jeremy](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto%20persona%201.png) a besoin de se divertir lors de ces trajets en bus. Notre application lui permet de jouer de la même manière que *Clash Royale*, mais il lui sera aussi possible de prendre des photos pour créer de nouveaux decks.
 
-La nature assez originale du jeu pourra intéresser Jeremy qui a déjà écumer le play store et est à la recherche de nouveau jeux.
+La nature assez originale du jeu pourra intéresser Jeremy qui a déjà écumé le play store et est à la recherche de nouveau jeux.
 
 Jeremy n'est pas intéresser par les jeux sur ordinateur comme *The Cosmic Wheel Sisterhood* car il ne possède pas de pc. De la même manière un pierre-feuille-ciseau en jeu de carte ne lui servirait pas à grand chose seul dans le bus.
 
@@ -107,7 +107,7 @@ Jeremy n'est pas intéresser par les jeux sur ordinateur comme *The Cosmic Wheel
 
 [Cloé](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto%20persona%202.png) apprécie les jeux de sociétés, elle sera donc attirée par le jeu. Cloé n'aime pas devoir s'investir beaucoup dans les jeux, des jeux comme *Clash Royale* ou *The Cosmic Wheel Sisterhood* peuvent donc la rebuter (par exemple Clash Royale demande beaucoup de temps pour obtenir les cartes).
 
-Il est à noter que Cloé apprécie la photographie, elle appréciera donc jouer avec de belles images qu'elle aura pu prendre elle-même. Le design simple est épuré de PictureToCard pourra mettre en avant ses photos à la manière d'un album.
+Il est à noter que Cloé apprécie la photographie, elle appréciera donc jouer avec de belles images qu'elle aura pu prendre elle-même. Le design simple et épuré de PictureToCard pourra mettre en avant ses photos à la manière d'un album.
 
 Pour pouvoir jouer à notre jeu -Cloé ne parlant pas français- il devra être possible de changer la langue.
 
