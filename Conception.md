@@ -1,4 +1,4 @@
-# Pseudo-personas
+# Pseudo-personas {#personnas}
 
 Nous détaillons ici les personas que nous considérerons pour la conception de notre application.
 
