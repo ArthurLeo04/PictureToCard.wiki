@@ -18,6 +18,10 @@ Nous notons aussi le niveau d'intérêts. Cela correspond à la priorité que no
 
 # Flux d'utilisation
 
+Pour diviser le travail, nous avons découpé le flux d'utilisation en plusieurs parties.
+
+Nous avons de plus ajouté un flux d'utilisation pour le tutoriel, qui sera un point important de notre application.
+
 ## Modifier/Créer un deck
 
 ![Flux d'utilisation Modifier ou Créer un deck](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Modifier_Cr%C3%A9er%20un%20deck.jpg)
@@ -35,6 +39,8 @@ Nous notons aussi le niveau d'intérêts. Cela correspond à la priorité que no
 ![Flux d'utilisation Tutoriel du jeu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Tutoriel.png)
 
 # Croquis
+
+Voici quelques croquis qui ont été réaliser pour la recherche du design du jeu.
 
 ![Croquis de l'application](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/370244297_1494719227736480_849924965801990861_n.jpg)
 
