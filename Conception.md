@@ -39,3 +39,7 @@ Nous notons aussi le niveau d'intérêts. Cela correspond à la priorité que no
 ![Croquis de l'application](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/370244297_1494719227736480_849924965801990861_n.jpg)
 
 # Fil de fer
+
+Nous avons réaliser un [prototype](https://www.figma.com/proto/zQhtHJcg7UIKpek6XRbo0M/PictureToCard?type=design&node-id=1-247&t=Asx7gfbYaMy3s0s2-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A247&show-proto-sidebar=1&mode=design) de notre application sur Figma.
+
+Il est à noter que nous n'avons pas pu simuler le fonctionnement du jeu, pour cela nous avons utiliser un prototype avec des bouts de papier.
