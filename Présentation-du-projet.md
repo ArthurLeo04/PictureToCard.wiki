@@ -31,3 +31,49 @@ Nous pensons de plus que le jeu serait très intéressant si les joueurs devaien
 # Intérêt de l'application
 
 L'application a pour but principal d'être joué durant de courtes sessions. Le jeu en lui-même n'est pas très complexe, mais demande suffisamment de stratégie pour le rendre intéressant à jouer. Le principe de prise de photo invite le joueur à prendre des photos de temps en temps pour trouver de nouveaux effets qui s'ajouteront à sa collection.
+
+# Présentation d'application similaire
+
+## CLash Royal
+
+Clash Royale est un jeu mobile de stratégie en temps réel développé par Supercell. Il combine des éléments de jeu de cartes à collectionner, de tower defense et de stratégie en temps réel.
+### Points forts
+- Courtes sessions de jeu, de l'ordre de quelques minutes.
+- Graphismes et conception visuelle.
+- Événement et tournois fréquents.
+### Points faible
+- Pay-to-win.
+- Équilibrage des cartes.
+- Dépendance au temps.
+
+## The cosmic Wheel Sisterhood
+
+##Pierre Feuille Ciseaux Lézard Spock
+
+Le jeu "Pierre-Papier-Ciseaux-Lézard-Spock" est une variante étendue du jeu classique "Pierre-Papier-Ciseaux". Il a été popularisé par la série télévisée "The Big Bang Theory". 
+Les cinq éléments du jeu sont les suivants, et chaque élément peut être soit vainqueur, soit vaincu par un ou deux des autres éléments :
+
+- Pierre écrase Ciseaux (Pierre gagne contre Ciseaux).
+- Ciseaux coupent Papier (Ciseaux gagnent contre Papier).
+- Papier enveloppe Pierre (Papier gagne contre Pierre).
+- Pierre écrase Lézard (Pierre gagne contre Lézard).
+- Lézard empoisonne Spock (Lézard gagne contre Spock).
+- Spock casse Ciseaux (Spock gagne contre Ciseaux).
+- Ciseaux décapitent Lézard (Ciseaux gagnent contre Lézard).
+- Lézard mange Papier (Lézard gagne contre Papier).
+- Papier discrédite Spock (Papier gagne contre Spock).
+- Spock vaporise Pierre (Spock gagne contre Pierre).
+Les joueurs choisissent l'un des cinq éléments, et ensuite, la victoire ou la défaite est déterminée en fonction des interactions spécifiques entre les éléments. Le but du jeu est de deviner le choix de l'adversaire et de choisir l'élément qui le bat.
+
+Le jeu est principalement joué en mode duel, où deux joueurs se font face, mais il peut également être adapté pour des jeux de groupe. Il combine l'élément de chance avec une stratégie pour anticiper les choix de l'adversaire.
+
+### Points forts
+- Variété des options de jeu.
+- Complexité stratégique.
+
+### Points faibles
+- Limité en duel.
+- Possible seulement en présentiel.
+
+# Valeur ajoutée
+
