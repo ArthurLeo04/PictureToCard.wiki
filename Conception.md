@@ -6,16 +6,15 @@ Dans le contexte de notre application, nous nous sommes intéressés au **Profil
 
 Nous notons aussi le niveau d'intérêts. Cela correspond à la priorité que nous mettrons pour convenir à ce proto-personas.
 
-<div style="display:flex; justify-content:center;">
+<div style="display:flex;">
   <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto%20persona%202.png" alt="Personna 2" width="400" />
   <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto%20persona%201.png" alt="Personna 1" width="400" />
 </div>
 
-![Personnas 1 et 2](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto-personas%201.png)
-
-![Personnas 3 et 4](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto-personas%202.png)
-
-
+<div style="display:flex;">
+  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto%20persona%203.png" alt="Personna 3" width="400" />
+  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto%20persona%204.png" alt="Personna 4" width="400" />
+</div>
 
 # Flux d'utilisation
 
