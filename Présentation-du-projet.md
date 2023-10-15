@@ -48,7 +48,7 @@ Clash Royale est un jeu mobile de stratégie en temps réel développé par Supe
 
 ## The cosmic Wheel Sisterhood
 
-##Pierre Feuille Ciseaux Lézard Spock
+## Pierre Feuille Ciseaux Lézard Spock
 
 Le jeu "Pierre-Papier-Ciseaux-Lézard-Spock" est une variante étendue du jeu classique "Pierre-Papier-Ciseaux". Il a été popularisé par la série télévisée "The Big Bang Theory". 
 Les cinq éléments du jeu sont les suivants, et chaque élément peut être soit vainqueur, soit vaincu par un ou deux des autres éléments :
