@@ -93,5 +93,31 @@ The Cosmic Wheel Sisterhood est un jeu narratif où l'une des mécaniques princi
 
 # Valeur ajoutée
 
-PictureToCard est une application mobile qui répond aux attentes des personas tout en se distinguant des applications/jeux précédemment présentés.
-L'aspect ludique qui consiste à prendre des photos différentes répond aux attentes d'Anne, qui souhaite une activité en plein air avec ses petits-enfants, toujours collés devant leur écran à jouer à Clash Royale. Sortir pour prendre des photos pourrait être une bonne excuse. De plus, Jeremy pourrait créer son propre deck en prenant des photos lors de ses trajets en bus, ce qui le divertirait, tout en satisfaisant Salomon, qui ne serait pas frustré par l'aspect stratégique de l'occupation de ses trajets, ce qui n'est pas réalisable avec une version classique de pierre-feuille-ciseaux. La faible complexité du jeu convient parfaitement à Cloé, qui ne recherche pas des jeux trop compliqués, tels que The Cosmic Wheel Sisterhood.
+**PictureToCard** est une application mobile qui répond aux attentes des personas tout en se distinguant des applications/jeux précédemment présentés.
+
+## Répondre aux besoins de Jeremy
+
+[Jeremy](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto%20persona%201.png) a besoin de se divertir lors de ces trajets en bus. Notre application lui permet de jouer de la même manière que *Clash Royale*, mais il lui sera aussi possible de prendre des photos pour créer de nouveaux decks.
+
+## Répondre aux besoins de Cloé
+
+[Cloé](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto%20persona%202.png) apprécie les jeux de sociétés, elle sera donc attirée par le jeu. Cloé n'aime pas devoir s'investir beaucoup dans les jeux, des jeux comme *Clash Royale* ou *The Cosmic Wheel Sisterhood* peuvent donc la rebuter (par exemple Clash Royale demande beaucoup de temps pour obtenir les cartes).
+
+Il est à noter que Cloé apprécie la photographie, elle appréciera donc jouer avec de belles images qu'elle aura pu prendre elle-même. Le design simple est épuré de PictureToCard pourra mettre en avant ses photos à la manière d'un album.
+
+Pour pouvoir jouer à notre jeu -Cloé ne parlant pas français- il devra être possible de changer la langue.
+
+## Répondre aux besoins de Salomon
+
+[Salomon](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto%20persona%203.png) a du mal à se montrer en train de jouer à des jeux qu'il juge "enfantin". Il lui sera donc impossible de jouer par exemple à *Clash Royale*. PictureToCard devra ainsi avoir un design simple et épuré pour le satisfaire.
+
+*The Cosmic Wheel Sisterhood* pourrai aussi l'intéresser, mais il souhaite un jeu sur téléphone.
+
+En sachant que le principe du Pierre-Feuille-Ciseau est extrêmement simple et connu, Salomon pourra essayer de présenter PictureToCard à ses collègues sans avoir peur de les perdre.
+
+## Répondre aux besoins d'Anne
+
+L'aspect ludique qui consiste à prendre des photos différentes répond aux attentes d'[Anne](https://github.com/ArthurLeo04/PictureToCard/commit/c6ff32e428369e1d1b47479ba7e99cb75678bd32), qui souhaite une activité en plein air avec ses petits-enfants, toujours collés devant leur écran à jouer à *Clash Royale*. Sortir pour prendre des photos pourrait être une bonne excuse.
+
+L'age de Anne pourrait être une difficulté pour l'introduire à notre jeu par son manque de maîtrise dans le numérique, problème que n'aurait pas le Pierre-Feuille-Ciseau en jeu de carte. Il sera donc intéressant de ce concentrer sur le tutoriel de PictureToCard pour simplifier l'apprentissage d'Anne.
+
