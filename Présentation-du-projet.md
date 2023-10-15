@@ -93,3 +93,5 @@ The Cosmic Wheel Sisterhood est un jeu narratif où l'une des mécaniques princi
 
 # Valeur ajoutée
 
+PictureToCard est une application mobile qui répond aux attentes des personas tout en se distinguant des applications/jeux précédemment présentés.
+L'aspect ludique qui consiste à prendre des photos différentes répond aux attentes d'Anne, qui souhaite une activité en plein air avec ses petits-enfants. Sortir pour prendre des photos pourrait être une bonne excuse. De plus, Jeremy pourrait créer son propre deck en prenant des photos lors de ses trajets en bus, ce qui le divertirait, tout en satisfaisant Salomon, qui ne serait pas frustré par l'aspect stratégique de l'occupation de ses trajets. La faible complexité du jeu convient parfaitement à Cloé, qui ne cherche pas des jeux trop compliqués.
