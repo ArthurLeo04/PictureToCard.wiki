@@ -40,7 +40,7 @@ Nous avons de plus ajouté un flux d'utilisation pour le tutoriel, qui sera un p
 
 # Croquis
 
-Voici quelques croquis qui ont été réaliser pour la recherche du design du jeu.
+Voici quelques croquis qui ont été réalisé pour la recherche du design du jeu.
 
 ![Croquis de l'application](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/370244297_1494719227736480_849924965801990861_n.jpg)
 
