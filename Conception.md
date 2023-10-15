@@ -6,7 +6,7 @@ Dans le contexte de notre application, nous nous sommes intéressés au **Profil
 
 Nous notons aussi le niveau d'intérêts. Cela correspond à la priorité que nous mettrons pour convenir à ce proto-personas.
 
-<div style="display:flex;">
+<div style="display:flex; justify-content:center;">
   <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto%20persona%202.png" alt="Personna 2" width="400" />
   <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Proto%20persona%201.png" alt="Personna 1" width="400" />
 </div>
