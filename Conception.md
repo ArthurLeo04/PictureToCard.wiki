@@ -34,4 +34,8 @@ Nous notons aussi le niveau d'intérêts. Cela correspond à la priorité que no
 
 ![Flux d'utilisation Tutoriel du jeu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Tutoriel.png)
 
+# Croquis
+
+![Croquis de l'application](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/370244297_1494719227736480_849924965801990861_n.jpg)
+
 # Fil de fer
