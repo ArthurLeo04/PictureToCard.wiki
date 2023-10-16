@@ -125,3 +125,13 @@ L'aspect ludique qui consiste à prendre des photos différentes répond aux att
 
 L'age de Anne pourrait être une difficulté pour l'introduire à notre jeu par son manque de maîtrise dans le numérique, problème que n'aurait pas le Pierre-Feuille-Ciseau en jeu de carte. Il sera donc intéressant de ce concentrer sur le tutoriel de PictureToCard pour simplifier l'apprentissage d'Anne.
 
+## Comparatif aux jeux mobiles
+
+Notre application étant un jeu mobile, nous nous devons de présenter la valeur ajouté de notre application dans ce contexte.
+
+Notre principal avantage dans ce milieu est le système de financement : notre application ne nécessite pas de serveur ou de modération vue que chaque utilisateur possède en local sa collection et qu'il n'y aura pas de match en ligne. Ainsi la plupart des jeux mobile limitent l'accès au contenu du jeu pour faire passer le joueur à la caisse. Dans notre cas le joueur n'aura besoin que de prendre des photos pour avoir des cartes pour jouer.
+
+De plus notre notre cœur gameplay est assez original, dans le sens où il n'existe pas de jeu connu ne reprenant ni le jeu ni la méthode d'acquisition de cartes. Notre objectif sera donc de mettre en avant cette originalité.
+
+Enfin certains avantages plus spécifiques ont été présenté pour répondre aux besoins de nos personas et serviront de valeur ajoutés dans le contexte du jeu mobile.
+
