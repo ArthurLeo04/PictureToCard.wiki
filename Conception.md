@@ -56,13 +56,13 @@ Vous pouvez néanmoins observer quelques captures d'écran de ce fil de fer, que
 <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/menu.PNG" width="200">
 
 ### Photo
-![Photo](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/photo.PNG){:width="200px"}
+<img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/photo.PNG" width="200">
 
 ### Modification du deck
-![Modification](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/modif.PNG){:width="200px"}
+<img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/modif.PNG" width="200">
 
 ### Collection
-![Collection](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/collection.PNG){:width="200px"}
+<img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/collection.PNG" width="200">
 
 ### Jeu
-![Jeu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/battle.PNG){:width="200px"}
+<img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/battle.PNG" width="200">
