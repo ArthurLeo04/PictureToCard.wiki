@@ -53,16 +53,16 @@ Il est à noter que nous n'avons pas pu simuler le fonctionnement du jeu, pour c
 Vous pouvez néanmoins observer quelques captures d'écran de ce fil de fer, que vous pouvez tester pour son interactivité sur Figma.
 
 ### Menu
-![Menu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/menu.PNG)
+![Menu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/menu.PNG){:width="200px"}
 
 ### Photo
-![Photo](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/photo.PNG)
+![Photo](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/photo.PNG){:width="200px"}
 
 ### Modification du deck
-![Modification](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/modif.PNG)
+![Modification](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/modif.PNG){:width="200px"}
 
 ### Collection
-![Collection](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/collection.PNG)
+![Collection](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/collection.PNG){:width="200px"}
 
 ### Jeu
-![Jeu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/battle.PNG)
+![Jeu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/battle.PNG){:width="200px"}
