@@ -25,20 +25,27 @@ Nous avons de plus ajouté un flux d'utilisation pour le tutoriel, qui sera un p
 ## Modifier/Créer un deck
 
 <div style="display:flex;">
-  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Modifier_Cr%C3%A9er%20un%20deck.jpg" alt="Personna 2" width="800" />
+  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Modifier_Cr%C3%A9er%20un%20deck.jpg" alt="Personna 2" width="700" />
 </div>
 
 ## Lancer une partie
 
-![Flux d'utilisation Lancer une partie](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Lancer%20une%20partie.jpg)
+<div style="display:flex;">
+  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Lancer%20une%20partie.jpg" width="700" />
+</div>
 
 ## Prendre une photo
 
-![Flux d'utilisation Prendre une photo](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utiisation%20Prendre%20une%20photo.png)
+<div style="display:flex;">
+  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utiisation%20Prendre%20une%20photo.png" width="700" />
+</div>
 
 ## Tutoriel du jeu
 
-![Flux d'utilisation Tutoriel du jeu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Tutoriel.png)
+<div style="display:flex;">
+  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Tutoriel.png" width="700" />
+</div>
+
 
 # Croquis
 
