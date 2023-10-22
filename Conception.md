@@ -43,7 +43,7 @@ Nous avons de plus ajouté un flux d'utilisation pour le tutoriel, qui sera un p
 ## Tutoriel du jeu
 
 <div style="display:flex;">
-  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Tutoriel.png" width="600" />
+  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Tutoriel.png" width="400" />
 </div>
 
 
