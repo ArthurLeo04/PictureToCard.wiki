@@ -25,7 +25,7 @@ Nous avons de plus ajouté un flux d'utilisation pour le tutoriel, qui sera un p
 ## Modifier/Créer un deck
 
 <div style="display:flex;">
-  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Modifier_Cr%C3%A9er%20un%20deck.jpg" alt="Personna 2" width="1000" />
+  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Modifier_Cr%C3%A9er%20un%20deck.jpg" alt="Personna 2" width="800" />
 </div>
 
 ## Lancer une partie
