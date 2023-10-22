@@ -49,3 +49,20 @@ Voici quelques croquis qui ont été réalisé pour la recherche du design du je
 Nous avons réaliser un [prototype](https://www.figma.com/proto/zQhtHJcg7UIKpek6XRbo0M/PictureToCard?type=design&node-id=1-247&t=Asx7gfbYaMy3s0s2-1&scaling=scale-down&page-id=0%3A1&starting-point-node-id=1%3A247&show-proto-sidebar=1&mode=design) de notre application sur Figma.
 
 Il est à noter que nous n'avons pas pu simuler le fonctionnement du jeu, pour cela nous avons utiliser un prototype avec des bouts de papier.
+
+Vous pouvez néanmoins observer quelques captures d'écran de ce fil de fer, que vous pouvez tester pour son interactivité sur Figma.
+
+### Menu
+![Menu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/menu.PNG)
+
+### Photo
+![Photo](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/photo.PNG)
+
+### Modification du deck
+![Modification](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/modif.PNG)
+
+### Collection
+![Collection](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/collection.PNG)
+
+### Jeu
+![Jeu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/battle.PNG)
