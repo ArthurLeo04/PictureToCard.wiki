@@ -52,20 +52,39 @@ Il est à noter que nous n'avons pas pu simuler le fonctionnement du jeu, pour c
 
 Vous pouvez néanmoins observer quelques captures d'écran de ce fil de fer, que vous pouvez tester pour son interactivité sur Figma.
 
-<div style="display: flex; flex-direction: column; align-items: center; text-align: center;">
-    Menu
-    <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/menu.PNG" width="200">
-
-    Photo
-    <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/photo.PNG" width="200">
-
-    Modification du deck
-    <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/modif.PNG" width="200">
-
-    Collection
-    <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/collection.PNG" width="200">
-
-    Jeu
-    <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/battle.PNG" width="200">
-</div>
-
+<table>
+  <tr>
+    <td style="text-align:center;">
+      Menu
+    </td>
+    <td style="text-align:center;">
+      Photo
+    </td>
+    <td style="text-align:center;">
+      Modification du deck
+    </td>
+    <td style="text-align:center;">
+      Collection
+    </td>
+    <td style="text-align:center;">
+      Jeu
+    </td>
+  </tr>
+  <tr>
+    <td>
+      <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/menu.PNG" width="200">
+    </td>
+    <td>
+      <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/photo.PNG" width="200">
+    </td>
+    <td>
+      <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/modif.PNG" width="200">
+    </td>
+    <td>
+      <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/collection.PNG" width="200">
+    </td>
+    <td>
+      <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/battle.PNG" width="200">
+    </td>
+  </tr>
+</table>
