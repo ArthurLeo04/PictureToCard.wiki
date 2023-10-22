@@ -53,7 +53,7 @@ Il est à noter que nous n'avons pas pu simuler le fonctionnement du jeu, pour c
 Vous pouvez néanmoins observer quelques captures d'écran de ce fil de fer, que vous pouvez tester pour son interactivité sur Figma.
 
 ### Menu
-![Menu](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/menu.PNG){:width="200px"}
+<img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/menu.PNG" width="200">
 
 ### Photo
 ![Photo](https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/photo.PNG){:width="200px"}
