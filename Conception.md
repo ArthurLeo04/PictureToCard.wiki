@@ -37,13 +37,13 @@ Nous avons de plus ajouté un flux d'utilisation pour le tutoriel, qui sera un p
 ## Prendre une photo
 
 <div style="display:flex;">
-  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utiisation%20Prendre%20une%20photo.png" width="700" />
+  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utiisation%20Prendre%20une%20photo.png" width="600" />
 </div>
 
 ## Tutoriel du jeu
 
 <div style="display:flex;">
-  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Tutoriel.png" width="700" />
+  <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/Flux%20d'utilisation%20Tutoriel.png" width="600" />
 </div>
 
 
