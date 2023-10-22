@@ -51,22 +51,15 @@ Nous avons réaliser un [prototype](https://www.figma.com/proto/zQhtHJcg7UIKpek6
 Il est à noter que nous n'avons pas pu simuler le fonctionnement du jeu, pour cela nous avons utiliser un prototype avec des bouts de papier.
 
 Vous pouvez néanmoins observer quelques captures d'écran de ce fil de fer, que vous pouvez tester pour son interactivité sur Figma.
-
+### Menu/Photo/Modification du deck
 <div style="display:flex;">
-### Menu
 <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/menu.PNG" width="200">
-
-### Photo
 <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/photo.PNG" width="200">
-
-### Modification du deck
 <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/modif.PNG" width="200">
 </div>
 
+### Collection/Jeu
 <div style="display:flex;">
-### Collection
 <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/collection.PNG" width="200">
-
-### Jeu
 <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/battle.PNG" width="200">
 </div>
