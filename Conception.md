@@ -52,19 +52,20 @@ Il est à noter que nous n'avons pas pu simuler le fonctionnement du jeu, pour c
 
 Vous pouvez néanmoins observer quelques captures d'écran de ce fil de fer, que vous pouvez tester pour son interactivité sur Figma.
 
-<div style="display:flex; flex-direction: column; align-items: center; text-align: center;">
-    ### Menu
+<div style="display: flex; flex-direction: column; align-items: center; text-align: center;">
+    Menu
     <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/menu.PNG" width="200">
-    
-    ### Photo
+
+    Photo
     <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/photo.PNG" width="200">
-    
-    ### Modification du deck
+
+    Modification du deck
     <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/modif.PNG" width="200">
-    
-    ### Collection
+
+    Collection
     <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/collection.PNG" width="200">
-    
-    ### Jeu
+
+    Jeu
     <img src="https://github.com/ArthurLeo04/PictureToCard/blob/main/Conception/img/battle.PNG" width="200">
 </div>
+
