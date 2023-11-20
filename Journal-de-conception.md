@@ -2,9 +2,12 @@
 
 ## Évolution du concept 
 
-- Le fragment jeu est devenu une activité du fragment menu, nous avons fait ce choix par soucis de simplicité et pour pouvoir controler plus facilement le lancement de la partie cela permet d'être également plus compréhensible pour les personne qui sont peu habitué au appareil tel que Anne
-- La fonctionnalité photo a été un peu modifié au lieu que l'appareil photo sois directement visible sur le fragment photo un bouton redirige vers l'application appareil photo de l'appareil, pour la même raison qu'avant par soucis de simplicité pour ceux tel que Anne qui n'ont pas l'habitude des technologie et égalemetn pour faciliter la prochaine modification
-- Le joueur aura la possibilité d'importer des photo directement depuis ses archives, pour les personne tels que  Jérémi ou Salomon simplement jouer pendant les trajets, ainsi simplement importer une photo est plus rapide et permet de diversifier les cartes pour plus de diversité parmis les cartes et une meilleur gestion du deck
+-Le fragment jeu a été transformé en une activité accessible depuis le fragment menu. Ce choix a été motivé par la simplicité et la facilité de contrôle lors du lancement d'une partie. Cette modification rend également le processus plus compréhensible, notamment pour les personnes peu familières avec les appareils, comme Anne.
+
+-La fonctionnalité photo a subi quelques ajustements. Au lieu d'afficher directement l'appareil photo sur le fragment photo, un bouton redirige désormais vers l'application appareil photo de l'appareil. Cette modification vise à simplifier l'interface, particulièrement pour des utilisateurs tels qu'Anne, peu habitués aux technologies. De plus, cela facilitera les prochaines modifications prévues.
+
+-Dans cette nouvelle version, les joueurs auront la possibilité d'importer des photos directement depuis leurs archives. Cette fonctionnalité a été ajoutée pour des utilisateurs comme Jérémy ou Salomon, qui préfèrent jouer pendant leurs trajets. L'importation directe de photos offre une option plus rapide et diversifiée, permettant ainsi d'ajouter de la variété aux cartes et une meilleure gestion du deck.
+
 
 ## Fonctionnalité
 
