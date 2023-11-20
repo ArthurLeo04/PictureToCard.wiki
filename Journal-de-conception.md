@@ -2,12 +2,13 @@
 
 ## Évolution du concept 
 
--Le fragment jeu a été transformé en une activité accessible depuis le fragment menu. Ce choix a été motivé par la simplicité et la facilité de contrôle lors du lancement d'une partie. Cette modification rend également le processus plus compréhensible, notamment pour les personnes peu familières avec les appareils, comme Anne.
+- Le fragment jeu a été transformé en une activité accessible depuis le fragment menu. Ce choix a été motivé par la simplicité et la facilité de contrôle lors du lancement d'une partie. Cette modification rend également le processus plus compréhensible, notamment pour les personnes peu familières avec les appareils, telles qu'Anne.
 
--La fonctionnalité photo a subi quelques ajustements. Au lieu d'afficher directement l'appareil photo sur le fragment photo, un bouton redirige désormais vers l'application appareil photo de l'appareil. Cette modification vise à simplifier l'interface, particulièrement pour des utilisateurs tels qu'Anne, peu habitués aux technologies. De plus, cela facilitera les prochaines modifications prévues.
+- La fonctionnalité photo a subi quelques ajustements. Au lieu d'afficher directement l'appareil photo sur le fragment photo, un bouton redirige désormais vers l'application appareil photo de l'appareil. Cette modification vise à simplifier l'interface, en particulier pour des utilisateurs tels qu'Anne, peu habitués aux technologies. De plus, cela facilitera les prochaines modifications prévues qui nécessiteront alors deux boutons, l'un pour la prise de photo et l'autre pour la modification suivante.
 
--Dans cette nouvelle version, les joueurs auront la possibilité d'importer des photos directement depuis leurs archives. Cette fonctionnalité a été ajoutée pour des utilisateurs comme Jérémy ou Salomon, qui préfèrent jouer pendant leurs trajets. L'importation directe de photos offre une option plus rapide et diversifiée, permettant ainsi d'ajouter de la variété aux cartes et une meilleure gestion du deck.
+- Dans cette nouvelle version, les joueurs auront la possibilité d'importer des photos directement depuis leurs fichiers. Cette fonctionnalité a été ajoutée pour des utilisateurs comme Jérémy ou Salomon, qui préfèrent jouer pendant leurs trajets. L'importation directe de photos offre une option plus rapide et diversifiée, permettant ainsi d'ajouter de la variété aux cartes et une meilleure gestion du deck de jeu. 
 
+Le fragment photo aura alors deux boutons : le premier ouvrira l'application appareil photo du téléphone, et le deuxième accédera aux fichiers de l'utilisateur pour télécharger une image dans l'application.
 
 ## Fonctionnalité
 
