@@ -4,7 +4,7 @@
 
 - Le fragment jeu est devenu une activité du fragment menu, nous avons fait ce choix par soucis de simplicité et pour pouvoir controler plus facilement le lancement de la partie cela permet d'être également plus compréhensible pour les personne qui sont peu habitué au appareil tel que Anne
 - La fonctionnalité photo a été un peu modifié au lieu que l'appareil photo sois directement visible sur le fragment photo un bouton redirige vers l'application appareil photo de l'appareil, pour la même raison qu'avant par soucis de simplicité pour ceux tel que Anne qui n'ont pas l'habitude des technologie et égalemetn pour faciliter la prochaine modification
-- Le joueur aura la possibilité d'importer des photo directement depuis ses archives, pour les personne tels que  "insérer un prenom" simplement jouer pendant les trajets, ainsi simplement importer une photo est plus rapide et permet de diversifier les cartes pour plus de diversité parmis les cartes et une meilleur gestion du deck
+- Le joueur aura la possibilité d'importer des photo directement depuis ses archives, pour les personne tels que  Jérémi ou Salomon simplement jouer pendant les trajets, ainsi simplement importer une photo est plus rapide et permet de diversifier les cartes pour plus de diversité parmis les cartes et une meilleur gestion du deck
 
 ## Fonctionnalité
 
