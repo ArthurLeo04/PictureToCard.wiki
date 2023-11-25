@@ -12,6 +12,12 @@ Nos tests sont séparés en deux parties :
 
 Nous avons décider de retirer la question SEQ de la procédure de test, en effet indiquer une tâche à l'utilisateur aurait déjà biaisé son utilisation de l'application. De plus comme notre application ne possédait qu'une seule fonctionnalité au moment du test (jouer une partie), le test SEQ ce serait résumé à "Jouer une partie".
 
+## Améliorations
+
+## Améliorations
+
+- Un lien vers la page d'aide dois ce trouver sur la page d'acceuil, pour diriger rapidement le joueur vers les régles du jeu.
+- La page d'aide dois contenir des images du jeu et de l'interface utilisateur
 ## Résultats
 
 A travers 5 tests fait sur des utilisateurs correspondant à un profil étudiant en informatique, le résultat de la partie Jeu obtient pour note 72.5 / 100. Cette note est plutôt bonne, mais certains problèmes ont été soulevé par les tests:
