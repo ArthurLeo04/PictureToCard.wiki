@@ -8,7 +8,11 @@
 
 - Dans cette nouvelle version, les joueurs auront la possibilité d'importer des photos directement depuis leurs fichiers. Cette fonctionnalité a été ajoutée pour des utilisateurs comme Jérémy ou Salomon, qui préfèrent jouer pendant leurs trajets. L'importation directe de photos offre une option plus rapide et diversifiée, permettant ainsi d'ajouter de la variété aux cartes et une meilleure gestion du deck de jeu. Le fragment photo aura alors deux boutons : le premier ouvrira l'application appareil photo du téléphone, et le deuxième accédera aux fichiers de l'utilisateur pour télécharger une image dans l'application.
 
+- Suite aux tests d'utilisabilités, la page d'aide dois incorporer des vidéos ou des captures de l'interface de jeu. Les tests ont mis en avant que les utilisateurs avaient beaucoup de mal à comprendre le fonctionnement du jeu, et que même si l'interface de jeu invite intuitivement où cliquer, il est difficile de comprendre ce qui ce déroule en jeu.
+
 ## Fonctionnalité
+
+### Activité principale
 
 Dans l'activité principale, la mécanique de jeu a été mise en place. Le joueur se mesure à une intelligence artificielle (IA) qui cherche à maximiser son gain. Les joueurs ont la possibilité d'activer le pouvoir de leur carte à tout moment et peuvent également choisir d'abandonner en cours de partie.
 
@@ -21,3 +25,16 @@ Le fragment menu sert de point de départ pour lancer une nouvelle partie, offra
 La création du fragment collection constitue une étape vers la possibilité de gérer la collection de cartes. Bien que la page ait été mise en place, la fonctionnalité de gestion de la collection n'est pas encore implémentée.
 
 Enfin, le fragment help offre aux joueurs des informations essentielles, notamment un tableau des scores en fonction du type de carte. Cela permet aux joueurs d'obtenir des conseils et des indications utiles pour améliorer leur stratégie de jeu.
+
+### Activité de jeu
+
+L'activité de jeu est un constraint layout où sont placé les éléments suivants:
+- le bouton de power up pour utiliser le bonus d'une carte
+- les cartes dans la main du joueur
+- 6 textView pour afficher le résultat si le joueur joue la carte
+- un frameLayout pour contenir la carte sur le dessus de la pile
+- le score dans une textView
+- un bouton pour afficher la table des types
+- la main de l'adversaire
+
+Cette activité est controlé par le code 
