@@ -41,4 +41,6 @@ Cette activité est controlé par le code GameActivity.
 
 ### Affichage des cartes
 
+
+
 Les cartes sont un constraint layout qui va être dupliquer à de nombreux endroits dans l'application.
